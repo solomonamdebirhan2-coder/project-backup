@@ -1,4 +1,12 @@
-﻿# Python and project artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.env
+# Local demo persistence (contains only mock student/course data)
+data/course_state.json
+data/course_state.json.tmp
+# Never commit local secrets or machine-generated files
 __pycache__/
 *.py[cod]
 .venv/
