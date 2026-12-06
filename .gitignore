@@ -1,4 +1,15 @@
-﻿# Python and project artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.flask_secret
+accounts.txt
+requests.txt
+audit_log.txt
+*.tmp
+employees.txt
+# Never commit local secrets or machine-generated files
 __pycache__/
 *.py[cod]
 .venv/
