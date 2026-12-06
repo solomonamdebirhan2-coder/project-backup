@@ -1,0 +1,18 @@
+﻿# Python and project artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.flask_secret
+*.db
+*.sqlite
+*.sqlite3
+accounts.txt
+employees.txt
+requests.txt
+audit_log.txt
+*.pem
+*.key
