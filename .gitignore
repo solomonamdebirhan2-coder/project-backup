@@ -1,4 +1,9 @@
-﻿# Python and project artifacts
+.env
+*.db
+__pycache__/
+venv/
+.vscode/
+# Never commit local secrets or machine-generated files
 __pycache__/
 *.py[cod]
 .venv/
